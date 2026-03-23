@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # 🌾 FarmConnect — Farm-to-Consumer E-Commerce Marketplace
 
 > A full-stack multi-role web platform that eliminates agricultural middlemen by directly connecting verified farmers with consumers — featuring real-time messaging, an auction system, integrated payments, and an in-house delivery network.
