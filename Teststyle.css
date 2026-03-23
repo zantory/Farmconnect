@@ -1,0 +1,116 @@
+/* Basic styles */
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  /* Header styles */
+  header {
+    background-color: #f1f1f1;
+    padding: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  header img {
+    width: 150px;
+  }
+  
+  header nav {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  header nav li {
+    margin-right: 20px;
+  }
+  
+  header nav a {
+    text-decoration: none;
+    color: #333;
+  }
+  
+  /* Hero section styles */
+  .hero {
+    background-image: url("hero-image.jpg"); /* Replace with your image URL */
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+    text-align: center;
+    color: #fff;
+  }
+  
+  .hero h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+  }
+  
+  .hero p {
+    font-size: 1.5em;
+    margin-bottom: 30px;
+  }
+  
+  .hero a {
+    background-color: #007bff;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+  }
+  
+  /* Content section styles */
+  .content {
+    padding: 50px 0;
+  }
+  
+  .content .content-block {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 30px;
+    width: 50%;
+    float: left;
+  }
+  
+  .content .content-block:nth-child(2) {
+    clear: both;
+  }
+  
+  /* Footer styles */
+  footer {
+    background-color: #f1f1f1;
+    padding: 20px 0;
+    text-align: center;
+  }
+  
+  footer p {
+    margin-bottom: 10px;
+  }
+  
+  footer .social-media {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+  }
+  
+  footer .social-media li {
+    margin-right: 10px;
+  }
+  
+  footer .social-media a {
+    text-decoration: none;
+    color: #333;
+  }
+  
