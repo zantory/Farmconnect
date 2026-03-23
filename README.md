@@ -120,7 +120,7 @@ FarmConnect is built around **4 independent subsystems**, each with their own po
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR_USERNAME/FarmConnect.git
+git clone https://github.com/zantory/FarmConnect.git
 
 # 2. Move project into XAMPP htdocs folder
 cp -r FarmConnect /path/to/xampp/htdocs/
