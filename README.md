@@ -100,13 +100,6 @@ FarmConnect is built around **4 independent subsystems**, each with their own po
 - Farmer approval gate — only admin-verified farmers can list products
 - Admin portal URL is hidden from all user-facing pages
 
----
-
-## 📸 Screenshots
-
-> *(Add screenshots here — home page, product listing, cart, messaging, auction page, admin console)*
-
----
 
 ## ⚙️ Installation & Setup
 
