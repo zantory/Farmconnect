@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌾 FarmConnect — Farm-to-Consumer E-Commerce Marketplace
 
 > A full-stack multi-role web platform that eliminates agricultural middlemen by directly connecting verified farmers with consumers — featuring real-time messaging, an auction system, integrated payments, and an in-house delivery network.
@@ -183,3 +184,7 @@ FarmConnect/
 This project was submitted as the **Final Bachelor's Degree Project** at the Faculty of Informatics, Kaunas University of Technology (Lithuania), under the supervision of Dr. Germanas Budnikas. It received a **First Division grade**.
 
 The project addresses a real-world agricultural problem — the lack of direct digital channels between farmers and consumers — through an independently designed and implemented full-stack web platform built over approximately 3 months.
+=======
+# Farmconnect
+Full-stack farmer-to-consumer e-commerce marketplace built with PHP, MySQL, and JavaScript. Features 4 user roles (Admin, Farmer, Consumer, Delivery), real-time messaging, bulk auction system, PayPal payments, Google Maps delivery pricing, and an in-house delivery network. Built as Bachelor's capstone at KTU — First Division.
+>>>>>>> 2e27cc2cdde65f4a784dc2421aac95d592aff9db
