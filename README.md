@@ -187,4 +187,4 @@ The project addresses a real-world agricultural problem — the lack of direct d
 =======
 # Farmconnect
 Full-stack farmer-to-consumer e-commerce marketplace built with PHP, MySQL, and JavaScript. Features 4 user roles (Admin, Farmer, Consumer, Delivery), real-time messaging, bulk auction system, PayPal payments, Google Maps delivery pricing, and an in-house delivery network. Built as Bachelor's capstone at KTU — First Division.
->>>>>>> 2e27cc2cdde65f4a784dc2421aac95d592aff9db
+
